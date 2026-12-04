@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>q3 주문 폼</title>
+    <script src="q3.js" defer></script>
+  </head>
+  <body>
+    <form id="order-form">
+      <input name="customer" required placeholder="이름" />
+      <select name="menu">
+        <option>아메리카노</option>
+        <option>카페라떼</option>
+        <option>녹차라떼</option>
+      </select>
+      <input name="qty" type="number" min="1" value="1" />
+      <button type="submit">주문</button>
+    </form>
+    <p id="order-msg"></p>
+    <ul id="order-list"></ul>
+  </body>
+</html>

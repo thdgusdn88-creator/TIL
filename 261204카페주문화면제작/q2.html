@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>q2 수량 버튼</title>
+    <script src="q2.js" defer></script>
+    <style>
+      .warn {
+        color: red;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>아메리카노 4,500원</h2>
+    <button id="minus" type="button">-</button>
+    <span id="qty">0</span>
+    <button id="plus" type="button">+</button>
+    <p>합계: <strong id="total">0원</strong></p>
+
+    <textarea
+      id="request"
+      maxlength="30"
+      rows="2"
+      placeholder="요청사항"
+    ></textarea>
+    <span id="req-len">0/30</span>
+  </body>
+</html>
