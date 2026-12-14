@@ -1,0 +1,11 @@
+/* @import CSS 표준 문법 
+ 다른 스타일시트를 참*/
+
+@import "tailwindcss";
+
+/* Tailwindcss의 기본 레이어 */
+@layer base {
+  body {
+    @apply bg-amber-50 m-4 text-[1rem];
+  }
+}
